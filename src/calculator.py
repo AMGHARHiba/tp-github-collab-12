@@ -5,4 +5,5 @@ def add(a, b):
 
 def subtract(a, b):
     return a - b
-    
+def power(base, exp):
+return base ** exp    
